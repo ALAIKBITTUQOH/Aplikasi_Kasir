@@ -1,4 +1,4 @@
-# Kasir-Sederhana-byWZ
+# Kasir-Sederhana
 
 Berikut merupakan aplikasi kasir berbasis web dalam bentuk demo. Kedepannya akan dilakukan beberapa update pada aplikasi ini
 
